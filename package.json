@@ -23,22 +23,22 @@
     }
   },
   "dependencies": {
-    "@eslint/js": "latest",
+    "@eslint/js": "^10.0.1",
     "@types/lodash.merge": "^4.6.9",
-    "@types/node": "latest",
-    "eslint": "latest",
-    "eslint-plugin-prefer-arrow-functions": "latest",
-    "eslint-plugin-zod": "latest",
-    "jiti": "latest",
+    "@types/node": "^26.6.11",
+    "eslint": "^10.16.0",
+    "eslint-plugin-prefer-arrow-functions": "^3.10.2",
+    "eslint-plugin-zod": "^5.4.0",
+    "jiti": "^2.7.0",
     "lodash.merge": "^4.6.2",
-    "typescript": "6",
-    "typescript-eslint": "latest"
+    "typescript": "^7.0.2",
+    "typescript-eslint": "^8.74.0"
   },
   "devDependencies": {
-    "@types/json2md": "latest",
-    "json2md": "latest",
-    "prettier": "latest",
-    "tsdown": "latest"
+    "@types/json2md": "^1.5.4",
+    "json2md": "^2.0.4",
+    "prettier": "^3.10.2",
+    "tsdown": "^0.23.8"
   },
   "keywords": [
     "lint",
