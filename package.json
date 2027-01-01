@@ -32,7 +32,7 @@
     "eslint-plugin-zod": "latest",
     "jiti": "latest",
     "lodash.merge": "^4.6.2",
-    "typescript": "latest",
+    "typescript": "6",
     "typescript-eslint": "latest"
   },
   "devDependencies": {
