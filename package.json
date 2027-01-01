@@ -7,6 +7,7 @@
   "repository": "https://github.com/keift/rulint",
   "scripts": {
     "tests": "bun check && bun run lint && bun test",
+    "release": "bun run --check ./scripts/release.ts",
     "retouch": "bun run prettier",
     "build": "tsdown",
     "lint": "eslint ./",
@@ -31,7 +32,7 @@
     "eslint-plugin-zod": "latest",
     "jiti": "latest",
     "lodash.merge": "^4.6.2",
-    "typescript": "latest",
+    "typescript": "6",
     "typescript-eslint": "latest"
   },
   "devDependencies": {
