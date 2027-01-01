@@ -71,7 +71,7 @@ await fs.writeFile(
   path.join('./', 'README.md'),
   await prettier.format(
     readme_file.replace(
-      /<!-- START: rules_table -->[\s\S]*?<!-- END: rules_table -->/g,
+      /<!-- START: rules_table -->.*?<!-- END: rules_table -->/s,
 
       `<!-- START: rules_table -->
 
@@ -84,5 +84,3 @@ ${table.trim()}
     { parser: 'markdown', ...(await prettier.resolveConfig(path.join('./', '.prettierrc.json'))) }
   )
 );
-
-console.log('✅ Success');
