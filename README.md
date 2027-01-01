@@ -16,34 +16,21 @@
   <img src="https://img.shields.io/npm/unpacked-size/rulint?label=size&color=00bc7d"/>
 </div>
 
-## Contents
-
-- [About](#about)
-- [Features](#features)
-- [Installation](#installation)
-- [Documentation](#documentation)
-  - [Tree](#tree)
-  - [Import](#import)
-  - [Methods](#methods)
-  - [Recommended use](#recommended-use)
-  - [Types](#types)
-  - [Rules](#rules)
-
 ## About
 
 Strict ESLint presets for modern TypeScript.
 
 ## Features
 
-- Enforces type safety
-- Prohibits potentially unsafe patterns
-- Encourages modern syntax
-- Encourages more accurate [Zod](https://npmjs.com/package/zod) ([eslint-plugin-zod](https://npmjs.com/package/eslint-plugin-zod))
-- Encourages the use of arrow functions
-- Encourages the use of try/catch
-- Bans `var` and warns about proper use of `const` and `let`
-- Disallows interfaces, using only types
-- Requires explicit readonly and accessibility modifiers in classes
+- Enforces type safety.
+- Prohibits potentially unsafe patterns.
+- Encourages modern syntax.
+- Encourages more accurate [Zod](https://npmjs.com/package/zod) ([eslint-plugin-zod](https://npmjs.com/package/eslint-plugin-zod)).
+- Encourages the use of arrow functions.
+- Encourages the use of try/catch.
+- Bans `var` and warns about proper use of `const` and `let`.
+- Disallows interfaces, using only types.
+- Requires explicit readonly and accessibility modifiers in classes.
 - ...and [much more](#rules)!
 
 ## Installation
